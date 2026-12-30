@@ -1,0 +1,5 @@
+{
+  "frame":1,"center_m":[0,0,0.9],"ortho_width_m":1.9,"size":[800,1000],
+  "angles":{"front":[0,0],"profile":[90,0],"rear":[180,0],"quarter":[35,0]},
+  "clay":true,"samples":32,"device":"CPU","denoise":false
+}

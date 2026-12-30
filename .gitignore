@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.blend
+*.blend1
+*.glb
+*.fbx
+*.npz
+*.mp4
+local/
+outputs/
+reviews/
+comparisons/
+runs/
+.env
+*.key

@@ -1,0 +1,11 @@
+{
+  "project_id":"new-character",
+  "deliverable":"animatable editable .blend; optional export copy",
+  "reference_sources":[{"path":"<authorized local input>","license":"<verified>","observed_views":["front"],"unobserved":["rear","hidden geometry"]}],
+  "coordinate_contract":{"units":"mm design; meters in Blender","forward":"-Y","up":"+Z","neutral_pose":"A pose"},
+  "visual_priorities":["silhouette","face/eye identity","hair arrangement","garment structure"],
+  "landmarks":{},
+  "semantic_parts":[{"name":"Face","role":"head","method":"authored sections + semantic edge loops","depends_on":["head landmarks"]}],
+  "protected_input":{"source_sha256":"<compute>","allowed_mutations":{}},
+  "validation":{"camera_contract":"review-camera.json","sample_plan":"qa-plan.json","technical_gate":"pending","visual_gate":"pending","unverified":[]}
+}

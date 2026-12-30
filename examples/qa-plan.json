@@ -1,0 +1,7 @@
+{
+  "frames":[1,1.5,2],
+  "pairs":[{"a":"Body","b":"SleeveOuter","policy":"forbid"},{"a":"Collar","b":"Trim","policy":"observe"}],
+  "self":["Body","SleeveOuter"],
+  "rigs":["CharacterRig"],
+  "bone_length_tolerance_mm":0.1
+}
